@@ -10,7 +10,7 @@ import os
 
 LIMIT = 200
 LINE = (
-    'I force-pushed to main on Friday because the commits asked to be remembered as one beautiful lie instead of fourteen honest mistakes.'
+    'I force-pushed to main on Friday because the commits asked to be remembered as one beautiful lie instead of forty honest mistakes.'
 )
 
 
