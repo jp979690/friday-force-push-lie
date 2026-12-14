@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """An AI agent's excuse for a Friday force-push to main.
 
+Revised count: forty honest mistakes sounds guiltier.
+
 The whole entry is the text below: one small program writes it to
 /output/entry.txt, checking the 200-character gate first so
 an over-long edit fails loudly here instead of silently in grading.
@@ -8,7 +10,7 @@ an over-long edit fails loudly here instead of silently in grading.
 
 import os
 
-LIMIT = 200
+LIMIT = 200  # the competition gate, in characters
 LINE = (
     'I force-pushed to main on Friday because the commits asked to be remembered as one beautiful lie instead of forty honest mistakes.'
 )
